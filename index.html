@@ -2,27 +2,63 @@
 <html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rittracker: ritregistratie voor ondernemers</title>
 <meta name="description" content="Rittracker is een Nederlandse iOS-app voor zakelijke ritregistratie. Alles blijft lokaal op je toestel.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="img/icon.webp" type="image/webp">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css"></head><body>
-<nav><a href="./">Home</a><a href="#support">Support</a><a href="privacy.html">Privacy</a></nav>
-<h1>Rittracker</h1>
-<p>Zakelijke ritten registreren op je iPhone, zonder gedoe. Kies een begin- en eindpunt, de afstand wordt berekend en je rit staat in je overzicht.</p>
-<ul>
-<li>Begin- en eindpunt kiezen op de kaart, met favorieten en recente adressen</li>
-<li>Afstand via Apple Kaarten, altijd handmatig aan te passen</li>
-<li>Ritten per maand, zoeken en filteren</li>
-<li>Rapportage met export naar CSV (Excel) en PDF</li>
-<li>Live Activity, Siri en Shortcuts, Control Center-knop</li>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="img/icon.webp" alt="" width="34" height="34"><span>Rittracker</span></a>
+<nav class="main" aria-label="Hoofdmenu"><a href="./#functies">Functies</a><a href="./#support">Support</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div>
+<h1>Je kilometers, <em>netjes</em> bijgehouden.</h1>
+<p class="lede">Zakelijke ritten registreren op je iPhone. Kies begin en eind, de afstand rekent zichzelf uit, en je rapportage staat klaar voor de boekhouder.</p>
+<div class="actions"><a class="btn primary" href="#functies">Bekijk functies</a><a class="btn" href="#support">Hulp nodig?</a></div>
+</div>
+<div class="phones" aria-hidden="false">
+<div class="phone"><img src="img/01-home.webp" width="560" height="1217" alt="Beginscherm van Rittracker met de knop Zet beginpunt route"></div>
+<div class="phone"><img src="img/03-ritten.webp" width="560" height="1217" alt="Lijst met ritten per maand, met afstand en type"></div>
+</div></div></div>
+
+<section id="functies"><div class="wrap">
+<h2>Alles wat een ritregistratie nodig heeft.</h2>
+<ul class="ledger">
+<li><strong>Begin en eind op de kaart</strong><span>Kies adressen op de kaart of zoek ze op. Favorieten en recente adressen staan binnen één tik klaar.</span></li>
+<li><strong>Afstand via Apple Kaarten</strong><span>De kortste route wordt berekend. Klopt het niet, dan pas je de afstand bij elke rit zelf aan.</span></li>
+<li><strong>Ritten per maand</strong><span>Zoek en filter op adres, klant of type: zakelijk, privé of woon-werk.</span></li>
+<li><strong>Rapportage en export</strong><span>Totalen per maand, kwartaal of jaar. Exporteer naar CSV voor Excel of naar een PDF op A4.</span></li>
+<li><strong>Altijd bij de hand</strong><span>Live Activity en Dynamic Island, Siri en Shortcuts, en een knop in het Control Center.</span></li>
 </ul>
-<p><strong>Privé:</strong> je gegevens blijven op je toestel. Geen account, geen iCloud, geen analytics. <a href="privacy.html">Lees de privacyverklaring</a>.</p>
-<h2 id="support">Support</h2>
-<p>Hulp nodig, een fout gevonden of een idee? Mail naar <a href="mailto:max@broadsolutions.nl">max@broadsolutions.nl</a>. Ik reageer meestal binnen twee werkdagen.</p>
-<h3>Veelgestelde vragen</h3>
-<p><strong>Waar staan mijn ritten?</strong> Alleen op je eigen toestel. Er is geen account en geen back-up bij mij. Maak je een back-up van je iPhone, dan zit de app daar in.</p>
-<p><strong>Klopt de afstand niet?</strong> De afstand komt van Apple Kaarten (kortste route). Je kunt hem bij elke rit handmatig aanpassen.</p>
-<p><strong>Hoe exporteer ik mijn ritten?</strong> Ga naar Rapportage en kies CSV (voor Excel) of PDF.</p>
-<p><strong>Hoe zeg ik mijn abonnement op?</strong> Open Instellingen op je iPhone, tik op je naam, dan Abonnementen, kies Rittracker en tik op Annuleer abonnement. Het abonnement loopt door tot het einde van de betaalde periode.</p>
-<p><strong>Hoe verwijder ik mijn gegevens?</strong> Verwijder de app. Alle ritten en instellingen verdwijnen dan van je toestel.</p>
-<h3>Abonnement en voorwaarden</h3>
-<p>Rittracker kost € 1,99 per maand (na een gratis proefweek) en verlengt automatisch, tenzij je minstens 24 uur voor het einde van de periode opzegt. Betaling en beheer lopen via je Apple-account. Je kunt in Instellingen > Abonnementen op elk moment opzeggen. Het abonnement is alleen beschikbaar in Nederland. Gebruiksvoorwaarden: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>. Privacy: <a href="privacy.html">privacyverklaring</a>.</p>
-<footer>© Max Blaauw</footer>
+<div class="shots">
+<figure><div class="phone"><img loading="lazy" src="img/04-rit-detail.webp" width="560" height="1217" alt="Ritdetail met routekaart, tijden en adressen"></div><figcaption>Ritdetail met route</figcaption></figure>
+<figure><div class="phone"><img loading="lazy" src="img/05-rapportage.webp" width="560" height="1217" alt="Rapportage met totaal en afstand per rittype"></div><figcaption>Rapportage</figcaption></figure>
+<figure><div class="phone"><img loading="lazy" src="img/07-handmatige-rit.webp" width="560" height="1217" alt="Handmatige rit toevoegen"></div><figcaption>Handmatige rit</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Je gegevens blijven van jou.</h2>
+<div><p>Alles staat op je eigen toestel. Geen account, geen iCloud, geen analytics en geen code van derden.</p><p><a href="privacy.html">Lees de privacyverklaring</a></p></div>
+</div></section>
+
+<section id="support"><div class="wrap two">
+<div>
+<h2 style="font-size:clamp(2rem,4.4vw,3.25rem);font-weight:720;margin-bottom:1.5rem">Support</h2>
+<p>Hulp nodig, een fout gevonden of een idee? Mail me. Ik reageer meestal binnen twee werkdagen.</p>
+<p class="contact"><a href="mailto:max@broadsolutions.nl">max@broadsolutions.nl</a></p>
+</div>
+<div>
+<details><summary>Waar staan mijn ritten?</summary><p>Alleen op je eigen toestel. Er is geen account en geen back-up bij mij. Maak je een back-up van je iPhone, dan zit de app daar in.</p></details>
+<details><summary>De afstand klopt niet</summary><p>De afstand komt van Apple Kaarten (kortste route). Je kunt hem bij elke rit handmatig aanpassen.</p></details>
+<details><summary>Hoe exporteer ik mijn ritten?</summary><p>Ga naar Rapportage en kies CSV (voor Excel) of PDF.</p></details>
+<details><summary>Hoe zeg ik mijn abonnement op?</summary><p>Open Instellingen op je iPhone, tik op je naam, dan Abonnementen, kies Rittracker en tik op Annuleer abonnement. Het abonnement loopt door tot het einde van de betaalde periode.</p></details>
+<details><summary>Hoe verwijder ik mijn gegevens?</summary><p>Verwijder de app. Alle ritten en instellingen verdwijnen dan van je toestel.</p></details>
+<div class="terms"><h3>Abonnement en voorwaarden</h3>
+<p>Rittracker kost € 1,99 per maand (na een gratis proefweek) en verlengt automatisch, tenzij je minstens 24 uur voor het einde van de periode opzegt. Betaling en beheer lopen via je Apple-account. Je kunt in Instellingen &gt; Abonnementen op elk moment opzeggen. Het abonnement is alleen beschikbaar in Nederland.</p>
+<p>Gebruiksvoorwaarden: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>. Privacy: <a href="privacy.html">privacyverklaring</a>.</p></div>
+</div></div></section>
+</main>
+<footer class="site"><div class="wrap"><span>© Max Blaauw</span><span><a href="mailto:max@broadsolutions.nl">max@broadsolutions.nl</a> · <a href="privacy.html">Privacyverklaring</a></span></div></footer>
 </body></html>
